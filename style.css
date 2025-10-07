@@ -1,0 +1,70 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: #333333;
+  font-size: 15px;
+}
+
+html {
+  font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  /* background-color: aqua; */
+  background-image: url(/work.jpg);
+  background-size: cover;
+}
+
+form {
+  width: 400px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding: 30px;
+  border-radius: 26px;
+  /* backdrop-filter: blur(2px); */
+  background-color: white;
+  border: 2px solid #eaeaea;
+}
+
+h1 {
+  font-size: 35px;
+}
+
+.started {
+  font-size: 25px;
+}
+
+input {
+  outline: none;
+  border: 1px solid #eaeaea;
+  padding: 15px 10px;
+  border-radius: 10px;
+}
+
+.btn {
+  background-color: #0016df;
+  color: white;
+  border: none;
+  padding: 15px 0;
+  border-radius: 10px;
+}
+
+.register {
+  text-align: center;
+}
+
+.conditions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
